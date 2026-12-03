@@ -84,3 +84,7 @@ python knowledge/verify_application_retrieval.py
 | `knowledge_reuse_cases.json` | The thirteen JSON records in `analysis/data/cases/`, ordered by case number |
 
 Shared CSV and JSONL files are identical in both packages. See `LICENSE` and `NOTICE` for licensing and attribution.
+
+## Additional usage information
+
+Tested on Ubuntu 22.04.5 LTS with Python 3.10.12; dependencies are listed in requirements.txt. No specialized hardware is required for the core offline workflow. Installation and runtime vary with hardware and network conditions. For new data, follow the formats in the module READMEs; new reaction systems require adapting model configurations and rate laws.
